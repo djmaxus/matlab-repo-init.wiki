@@ -1,1 +1,1 @@
-footer test
+footer

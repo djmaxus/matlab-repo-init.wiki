@@ -5,7 +5,7 @@
 You can specify a set of MATLAB releases in [`matlab.yml`](https://github.com/djmaxus/matlab-repo-init/blob/main/.github/workflows/matlab.yml) workflow. 
 I suggest specifying only minimum and maximum versions to reduce computations.
 
-If a workflow run fails, read the logs to identify errors.
+If a workflow run doesn't work, please read the logs to identify any errors.
 
 **Note** that `matlab.buildtool.tasks.CodeIssuesTask` was introduced in **2023b**, 
 and [buildtool](https://mathworks.com/help/matlab/matlab_prog/overview-of-matlab-build-tool.html) itself in **2022b**
@@ -45,10 +45,19 @@ I recommend keeping it this way and configuring Code Analyzer instead.
 
 ### Configure Code Analyzer
 
+If you instead change the Code Analyzer settings of your MATLAB distribution, it will not affect other runners of your code, including GitHub Actions.
+This will slow down the merging of new code, as code check results might differ locally and in the cloud.
+
+Activity and severity of checks can be changed and preserved for your project using a **configuration file**.
+Official Documentation can be found [here](https://mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html).
+
+
 #### Suppress individual warnings
 
 A warning can be suppressed individually if it is considered false-positive or non-critical.
+The steps are:
+1. Right-click on the line with the warning
+2. Choose _Suppress Message..._
+3. Choose _On This Line_
 
-#### Advanced configuration
-
-https://uk.mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html
+After that, the warning will not be included in the count but will still be visible in the Code Analyzer in the "Suppressed Only" list.

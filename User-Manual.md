@@ -31,6 +31,14 @@ jobs:
       - uses: matlab-actions/run-build@v2
 ```
 
+## Adjust Code Checks
+
+## Adjust thresholds
+
 ## Configure Code Analyzer
+
+### Suppress individual warnings
+
+### Advanced configuration
 
 https://uk.mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html

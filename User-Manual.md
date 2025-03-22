@@ -45,8 +45,4 @@ plan(task) = CodeIssuesTask(WarningThreshold=0);
 
 ### Configure Code Analyzer
 
-#### Suppress individual warnings
-
-#### Advanced configuration
-
 https://uk.mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html

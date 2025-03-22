@@ -30,3 +30,7 @@ jobs:
           cache: true
       - uses: matlab-actions/run-build@v2
 ```
+
+## Configure Code Analyzer
+
+https://uk.mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html

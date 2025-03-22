@@ -35,6 +35,14 @@ jobs:
 
 ### Warning threshold
 
+This template works in a **strict mode by default**: all warnings are treated as errors by the `buildtool`
+and thus the [`matlab.yml`](https://github.com/djmaxus/matlab-repo-init/blob/main/.github/workflows/matlab.yml) workflow
+
+```matlab
+% In buildfile.m
+plan(task) = CodeIssuesTask(WarningThreshold=0);
+```
+
 ### Configure Code Analyzer
 
 #### Suppress individual warnings

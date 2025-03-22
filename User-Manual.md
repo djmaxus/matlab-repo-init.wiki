@@ -5,7 +5,7 @@
 You can specify a set of MATLAB releases in [`matlab.yml`](https://github.com/djmaxus/matlab-repo-init/blob/main/.github/workflows/matlab.yml) workflow. 
 I suggest specifying only minimum and maximum versions to reduce computations.
 
-If a workflow run doesn't work, please read the logs to identify any errors.
+If a workflow run doesn't work, please read the logs to identify errors.
 
 **Note** that `matlab.buildtool.tasks.CodeIssuesTask` was introduced in **2023b**, 
 and [buildtool](https://mathworks.com/help/matlab/matlab_prog/overview-of-matlab-build-tool.html) itself in **2022b**

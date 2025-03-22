@@ -19,7 +19,7 @@ jobs:
   buildtool:
     strategy:
       matrix:
-        release: [R2023b, R2024b]
+        release: [R2023b, R2024b] # List MATLAB releases here
     name: MATLAB checks
     runs-on: ubuntu-latest
     steps:

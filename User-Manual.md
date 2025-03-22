@@ -33,7 +33,7 @@ jobs:
 
 ## Adjust Code Checks
 
-### thresholds
+### Warning threshold
 
 ### Configure Code Analyzer
 

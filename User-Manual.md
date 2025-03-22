@@ -33,12 +33,12 @@ jobs:
 
 ## Adjust Code Checks
 
-## Adjust thresholds
+### thresholds
 
-## Configure Code Analyzer
+### Configure Code Analyzer
 
-### Suppress individual warnings
+#### Suppress individual warnings
 
-### Advanced configuration
+#### Advanced configuration
 
 https://uk.mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html

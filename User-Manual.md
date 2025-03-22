@@ -1,3 +1,30 @@
 [README](https://github.com/djmaxus/matlab-repo-init/blob/main/README.md)
 
-## Specify supported MATLAB releases
+## Specify supported MATLAB versions
+
+You can specify a set of MATLAB releases in [`matlab.yml`](https://github.com/djmaxus/matlab-repo-init/blob/main/.github/workflows/matlab.yml) workflow. 
+I suggest specifying only minimum and maximum versions to reduce computations.
+
+**Note** that `matlab.buildtool.tasks.CodeIssuesTask` was introduced in **2023b**, 
+and [buildtool](https://mathworks.com/help/matlab/matlab_prog/overview-of-matlab-build-tool.html) itself in **2022b**
+
+```yml
+on:
+  workflow_call:
+  workflow_dispatch:
+
+jobs:
+  buildtool:
+    strategy:
+      matrix:
+        release: [R2023b, R2024b]
+    name: MATLAB checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: matlab-actions/setup-matlab@v2
+        with:
+          release: ${{ matrix.release }}
+          cache: true
+      - uses: matlab-actions/run-build@v2
+```

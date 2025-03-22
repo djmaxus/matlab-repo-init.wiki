@@ -10,6 +10,8 @@ If a workflow run doesn't work, please read the logs to identify any errors.
 **Note** that `matlab.buildtool.tasks.CodeIssuesTask` was introduced in **2023b**, 
 and [buildtool](https://mathworks.com/help/matlab/matlab_prog/overview-of-matlab-build-tool.html) itself in **2022b**
 
+See also: https://mathworks.com/help/matlab/ref/codecompatibilityanalysis.analyzecodecompatibility.html
+
 ```yml
 on:
   workflow_call:

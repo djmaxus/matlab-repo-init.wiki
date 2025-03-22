@@ -43,6 +43,8 @@ plan(task) = CodeIssuesTask(WarningThreshold=0);
 
 I recommend keeping it this way and configuring Code Analyzer instead.
 
+In case of failing checks use Code Analyzer locally by running `codeAnalyzer` in Command Window.
+
 ### Configure Code Analyzer
 
 If you instead change the Code Analyzer settings of your MATLAB distribution, it will not affect other runners of your code, including GitHub Actions.

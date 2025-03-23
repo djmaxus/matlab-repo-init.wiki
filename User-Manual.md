@@ -1,3 +1,7 @@
+# Extended guide
+
+## Basic usage
+
 [README](https://github.com/djmaxus/matlab-repo-init/blob/main/README.md)
 
 ## Specify supported MATLAB versions
@@ -63,3 +67,5 @@ The steps are:
 3. Choose _On This Line_
 
 After that, the warning will not be included in the count but will still be visible in the Code Analyzer in the "Suppressed Only" list.
+
+## Similar projects

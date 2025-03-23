@@ -3,8 +3,14 @@
 Use either of these for a package named `package`:
 
 ```matlab
-help package;
-doc package;
+help package
+doc package
+```
+
+Example:
+
+```matlab
+help matlab-repo-init.init % help for function `init.m`
 ```
 
 https://mathworks.com/help/matlab/ref/help.html

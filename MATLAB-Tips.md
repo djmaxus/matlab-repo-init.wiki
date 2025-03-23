@@ -5,3 +5,4 @@ Use [Dependency Analyzer](https://mathworks.com/help/matlab/ref/dependencyanalyz
 ## Read More
 
 - https://mathworks.com/help/matlab/ref/codecompatibilityanalysis.analyzecodecompatibility.html
+- https://github.com/asteinh/dogma

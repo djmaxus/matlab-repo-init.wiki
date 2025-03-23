@@ -1,8 +1,8 @@
-## Basic usage
+# Basic usage
 
 [README](https://github.com/djmaxus/matlab-repo-init/blob/main/README.md)
 
-## Specify supported MATLAB versions
+# Specify supported MATLAB versions
 
 You can specify a set of MATLAB releases in [`matlab.yml`](https://github.com/djmaxus/matlab-repo-init/blob/main/.github/workflows/matlab.yml) workflow. 
 I suggest specifying only minimum and maximum versions to reduce computations.
@@ -33,7 +33,7 @@ jobs:
       - uses: matlab-actions/run-build@v2
 ```
 
-## Adjust Code Checks
+# Adjust Code Checks
 
 This template works in a **strict mode by default**: all warnings are treated as errors by the `buildtool`
 and thus the [`matlab.yml`](https://github.com/djmaxus/matlab-repo-init/blob/main/.github/workflows/matlab.yml) workflow
@@ -47,7 +47,7 @@ I recommend keeping it this way and configuring Code Analyzer instead.
 
 In case of failing checks use Code Analyzer locally by running `codeAnalyzer` in Command Window.
 
-### Configure Code Analyzer
+## Configure Code Analyzer
 
 If you instead change the Code Analyzer settings of your MATLAB distribution, it will not affect other runners of your code, including GitHub Actions.
 This will slow down the merging of new code, as code check results might differ locally and in the cloud.
@@ -56,7 +56,7 @@ Activity and severity of checks can be changed and preserved for your project us
 Official Documentation can be found [here](https://mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html).
 
 
-#### Suppress individual warnings
+### Suppress individual warnings
 
 A warning can be suppressed individually if it is considered false-positive or non-critical.
 The steps are:
@@ -66,4 +66,4 @@ The steps are:
 
 After that, the warning will not be included in the count but will still be visible in the Code Analyzer in the "Suppressed Only" list.
 
-## Similar projects
+# Similar projects

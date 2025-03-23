@@ -55,8 +55,7 @@ This will slow down the merging of new code, as code check results might differ 
 Activity and severity of checks can be changed and preserved for your project using a **configuration file**.
 Official Documentation can be found [here](https://mathworks.com/help/matlab/matlab_env/configure-code-analyzer.html).
 
-
-### Suppress individual warnings
+## Suppress individual warnings
 
 A warning can be suppressed individually if it is considered false-positive or non-critical.
 The steps are:

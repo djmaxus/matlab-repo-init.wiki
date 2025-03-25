@@ -65,4 +65,6 @@ The steps are:
 
 After that, the warning will not be included in the count but will still be visible in the Code Analyzer in the "Suppressed Only" list.
 
+# Setup `matlab-repo-patch`
+
 # Similar projects

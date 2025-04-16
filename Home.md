@@ -67,4 +67,14 @@ After that, the warning will not be included in the count but will still be visi
 
 # Use `matlab-repo-init` in existing repository
 
+[This](https://github.com/djmaxus/matlab-repo-init/blob/c23169df2fee260aeea7e960cc01e80372c02a26/.github/workflows/release-please.yml#L44-L52)
+release step attaches `matlab-repo-init-vX.X.X.zip` archive to every new release.
+The contents of this archive can be extracted to your public repository, 
+and the resulting changes can then be adjusted and committed.
+
+Please make sure you keep the copyright `NOTICE.txt` (or its contents merged to an equivalent file).
+
+I'd also appreciate if you mention me [@djmaxus](https://github.com/djmaxus) in your issue or PR
+so I can add your project to the list of known template uses.
+
 # Similar projects
